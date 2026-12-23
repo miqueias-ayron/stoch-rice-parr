@@ -7,7 +7,7 @@ load_dotenv()
 def main():
     print("Hello from stoch-rice-parr!")
 
-    information = input("Fale um pouco sobre você: ")
+    information = input("Tell us a little about yourself...\n")
 
     summary_template = """
         given the information {information} about a person I want you to create:
